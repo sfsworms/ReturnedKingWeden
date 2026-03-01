@@ -1,0 +1,7 @@
+NDiplomacy = {
+	WARGOAL_MAX_TICKING_WAR_SCORE = 40
+}
+
+NEconomy = {
+	OVER_FORT_LIMIT_MULTIPLIER = 10.0
+	}

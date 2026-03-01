@@ -1,0 +1,13 @@
+﻿{
+	"name":	"ReturnedKingWeden",
+	"id":	"sheb.kingweden",
+	"version":	"0.6",
+	"game_id": "eu5",
+    "picture": "thumbnail.png",
+	"supported_game_version":	"1.1.*",
+	"short_description":	"Adjustment for the EU5 twitter MP",
+	"tags":	["Balance"],
+	"relationships":	[],
+	"game_custom_data":	{
+}
+}

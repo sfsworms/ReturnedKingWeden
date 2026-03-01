@@ -1,0 +1,39 @@
+﻿insult_versus_player_1 = {
+	trigger = {
+		scope:recipient = {
+			is_ai = no
+		}
+	}
+}
+
+insult_versus_player_2 = {
+	trigger = {
+		scope:recipient = {
+			is_ai = no
+		}
+	}
+}
+
+insult_versus_player_3 = {
+	trigger = {
+		scope:recipient = {
+			is_ai = no
+		}
+	}
+}
+
+insult_versus_player_4 = {
+	trigger = {
+		scope:recipient = {
+			is_ai = no
+		}
+	}
+}
+
+insult_versus_player_5 = {
+	trigger = {
+		scope:recipient = {
+			is_ai = no
+		}
+	}
+}

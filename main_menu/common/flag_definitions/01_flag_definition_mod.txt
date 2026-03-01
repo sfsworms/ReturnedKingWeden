@@ -1,0 +1,19 @@
+PRZ = {
+    flag_definition = {
+        coa = PRZ_custom_flag  # This points to the CoA definition
+        priority = 10          # Higher priority flags are chosen first
+        trigger = {
+            # Optional: Add conditions like 'has_government = republic'
+        }
+    }
+}
+
+BRD = {
+    flag_definition = {
+        coa = BRD_custom_flag  # This points to the CoA definition
+        priority = 10          # Higher priority flags are chosen first
+        trigger = {
+            # Optional: Add conditions like 'has_government = republic'
+        }
+    }
+}
